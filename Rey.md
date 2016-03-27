@@ -8,6 +8,11 @@ A distributive ray tracing engine.
 ./configure && make
 ```
 
+### run all demos
+```
+./ci.sh
+```
+
 ### command
 ```
 ./build/demo/render/a.out -h
