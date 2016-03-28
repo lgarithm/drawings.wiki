@@ -26,6 +26,39 @@ A distributive ray tracing engine.
 # run master
 ./script/master.sh <worker addrs>
 ```
+### script
+```
+#!/usr/bin/env x-rey -f
+!!
+!! comment
+!!
+
+!! 
+-a 60
+-c front(30)
+-d 2kf
+-n 6
+-o output.bmp
+-p
+
+!! lights
+-l light((0,0,50), (0.1, 0.1, 0.1))
+-l light((-20,20,0), (0.1, 0.1, 0.1))
+-l light((20,20,0), (0.1, 0.1, 0.1))
+-l light((-20,-20,0), (0.1, 0.1, 0.1))
+-l light((20,-20,0), (0.1, 0.1, 0.1))
+
+!! models
+-m plane((0,0,-10), (0,0,1)) @ dc(yellow)
+-m plane((-25, 0, 0), (1, 0, 0)) @ 
+-m plane((25, 0, 0), (-1, 0, 0)) @ 
+-m sphere(3, (0, 0, -10)) @ dc(blue)
+-m sphere(3, (-9, 0, -10)) @ dc(blue)
+-m sphere(3, (9, 0, -10)) @ dc(blue
+-m sphere(3, (0, -9, -10)) @ dc(blue)
+-m sphere(3, (0, 9, -10)) @ dc(blue)
+-m sphere(3, (0, 0, 0)) @ dc(green), rf=1
+```
 
 ## Syntax (draft)
 ### BNF
